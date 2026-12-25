@@ -1,0 +1,95 @@
+{
+  "manifest_version": 3,
+  "name": "AI Slop Remover for Pinterest",
+  "version": "1.0.0",
+  "description": "Removes AI pins and ads from Pinterest, or stamps AI pins with a red AI SLOP screen.",
+  "minimum_chrome_version": "111",
+  "permissions": [
+    "storage"
+  ],
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "AI Slop Remover"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.pinterest.com/*",
+        "https://*.pinterest.at/*",
+        "https://*.pinterest.com.au/*",
+        "https://*.pinterest.ca/*",
+        "https://*.pinterest.ch/*",
+        "https://*.pinterest.cl/*",
+        "https://*.pinterest.de/*",
+        "https://*.pinterest.dk/*",
+        "https://*.pinterest.es/*",
+        "https://*.pinterest.fr/*",
+        "https://*.pinterest.co.uk/*",
+        "https://*.pinterest.ie/*",
+        "https://*.pinterest.it/*",
+        "https://*.pinterest.jp/*",
+        "https://*.pinterest.co.kr/*",
+        "https://*.pinterest.com.mx/*",
+        "https://*.pinterest.nz/*",
+        "https://*.pinterest.co.nz/*",
+        "https://*.pinterest.ph/*",
+        "https://*.pinterest.pt/*",
+        "https://*.pinterest.ru/*",
+        "https://*.pinterest.se/*"
+      ],
+      "exclude_matches": [
+        "https://ads.pinterest.com/*",
+        "https://analytics.pinterest.com/*"
+      ],
+      "css": [
+        "slop.css"
+      ],
+      "js": [
+        "settings.js",
+        "content.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://*.pinterest.com/*",
+        "https://*.pinterest.at/*",
+        "https://*.pinterest.com.au/*",
+        "https://*.pinterest.ca/*",
+        "https://*.pinterest.ch/*",
+        "https://*.pinterest.cl/*",
+        "https://*.pinterest.de/*",
+        "https://*.pinterest.dk/*",
+        "https://*.pinterest.es/*",
+        "https://*.pinterest.fr/*",
+        "https://*.pinterest.co.uk/*",
+        "https://*.pinterest.ie/*",
+        "https://*.pinterest.it/*",
+        "https://*.pinterest.jp/*",
+        "https://*.pinterest.co.kr/*",
+        "https://*.pinterest.com.mx/*",
+        "https://*.pinterest.nz/*",
+        "https://*.pinterest.co.nz/*",
+        "https://*.pinterest.ph/*",
+        "https://*.pinterest.pt/*",
+        "https://*.pinterest.ru/*",
+        "https://*.pinterest.se/*"
+      ],
+      "exclude_matches": [
+        "https://ads.pinterest.com/*",
+        "https://analytics.pinterest.com/*"
+      ],
+      "js": [
+        "page.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}

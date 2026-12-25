@@ -1,0 +1,57 @@
+/* page.js tags grid items with data-slop="ai" or data-slop="ad".
+   content.js puts the chosen mode on <html>. */
+
+/* Removed. Pinterest's grid ignores a height of 0 but closes the gap at 1px. */
+html[data-slop-ai="remove"] [data-grid-item][data-slop="ai"],
+html[data-slop-ads="remove"] [data-grid-item][data-slop="ad"] {
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+
+html[data-slop-ai="remove"] [data-slop="ai"] > [data-grid-item-idx],
+html[data-slop-ads="remove"] [data-slop="ad"] > [data-grid-item-idx] {
+  height: 1px !important;
+  overflow: hidden !important;
+}
+
+html[data-slop-ai="remove"] [data-slop="ai"] *,
+html[data-slop-ads="remove"] [data-slop="ad"] * {
+  visibility: hidden !important;
+}
+
+/* Red screen: the pin keeps its size but can't be seen, clicked or tabbed into. */
+html[data-slop-ai="stamp"] [data-grid-item][data-slop="ai"] {
+  container-type: inline-size;
+}
+
+html[data-slop-ai="stamp"] [data-grid-item][data-slop="ai"] * {
+  visibility: hidden !important;
+}
+
+html[data-slop-ai="stamp"] [data-grid-item][data-slop="ai"]::after,
+html:is([data-slop-ai="stamp"], [data-slop-ai="remove"]) [data-slop-main]::after {
+  content: "AI SLOP";
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 16px;
+  background: #f00;
+  color: #fff;
+  font: 700 21cqi/1 Helvetica, "Helvetica Neue", Arial, sans-serif;
+  letter-spacing: -0.04em;
+  white-space: nowrap;
+}
+
+/* An AI pin opened on its own page: the page has to stay, so the image is
+   covered in both modes. */
+html:is([data-slop-ai="stamp"], [data-slop-ai="remove"]) [data-slop-main] {
+  container-type: inline-size;
+  position: relative;
+}
+
+html:is([data-slop-ai="stamp"], [data-slop-ai="remove"]) [data-slop-main] * {
+  visibility: hidden !important;
+}

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>AI Slop Remover</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --paper: light-dark(#fff, #161616);
+    --ink: light-dark(#111, #f4f4f4);
+    --quiet: light-dark(#636363, #a3a3a3);
+    --line: light-dark(#d4d4d4, #3d3d3d);
+    --red: #f00;
+  }
+  * { box-sizing: border-box; }
+  body {
+    width: 304px;
+    margin: 0;
+    padding: 18px;
+    background: var(--paper);
+    color: var(--ink);
+    font: 14px/1.35 Helvetica, "Helvetica Neue", Arial, sans-serif;
+  }
+  fieldset { margin: 0; padding: 0; border: 0; }
+  legend { padding: 0; margin-bottom: 12px; font-size: 20px; font-weight: 700; letter-spacing: -0.03em; }
+  .modes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+  .mode { position: relative; display: block; text-align: center; cursor: pointer; }
+  input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+
+  .tile {
+    display: grid;
+    place-items: center;
+    height: 104px;
+    margin-bottom: 8px;
+    border-radius: 14px;
+    outline: 2px solid transparent;
+    outline-offset: 3px;
+  }
+  .remove .tile { border: 2px dashed var(--line); }
+  .stamp .tile { background: var(--red); color: #fff; font-size: 17px; font-weight: 700; letter-spacing: -0.04em; }
+  .off .tile { background: light-dark(#e6e6e6, #333); overflow: hidden; }
+  .off svg { width: 100%; height: 100%; display: block; }
+  .mode:has(:checked) .tile { outline-color: var(--ink); }
+  .mode:has(:checked) { font-weight: 700; }
+  .mode:has(:focus-visible) .tile { outline-color: Highlight; }
+
+  .ads {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 18px;
+    padding-top: 16px;
+    border-top: 1px solid var(--line);
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .switch { width: 40px; height: 24px; padding: 3px; border-radius: 12px; background: light-dark(#8a8a8a, #5c5c5c); }
+  .switch::before { content: ""; display: block; width: 18px; height: 18px; border-radius: 50%; background: #fff; transition: translate 0.15s; }
+  .ads:has(:checked) .switch { background: var(--red); }
+  .ads:has(:checked) .switch::before { translate: 16px; }
+  .ads:has(:focus-visible) .switch { outline: 2px solid Highlight; outline-offset: 2px; }
+  @media (prefers-reduced-motion: reduce) { .switch::before { transition: none; } }
+</style>
+</head>
+<body>
+  <form>
+    <fieldset>
+      <legend>AI pins</legend>
+      <div class="modes">
+        <label class="mode remove"><input type="radio" name="ai" value="remove"><span class="tile"></span>Remove</label>
+        <label class="mode stamp"><input type="radio" name="ai" value="stamp"><span class="tile" aria-hidden="true">AI SLOP</span>Red screen</label>
+        <label class="mode off"><input type="radio" name="ai" value="off"><span class="tile"><svg viewBox="0 0 80 104" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="56" cy="30" r="11" fill="#fff" opacity=".75"/><path d="M0 104V72l24-24 22 24 12-11 22 22v21z" fill="#888"/></svg></span>Show</label>
+      </div>
+    </fieldset>
+    <label class="ads">Remove ads<input type="checkbox" role="switch" name="ads"><span class="switch"></span></label>
+  </form>
+  <script src="settings.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
