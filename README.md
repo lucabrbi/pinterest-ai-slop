@@ -1,6 +1,6 @@
 # AI Slop Remover for Pinterest
 
-A Chrome extension that gets AI images and ads off Pinterest.
+A Chrome and Safari extension that gets AI images and ads off Pinterest.
 
 <img src="docs/popup.png" width="304" alt="The popup: Remove, Red screen or Show for AI pins, and a switch to remove ads">
 
@@ -11,7 +11,7 @@ A Chrome extension that gets AI images and ads off Pinterest.
 
 Changes apply straight away, without a reload.
 
-## Install
+## Install in Chrome
 
 1. Download this repository (**Code → Download ZIP**) and unzip it.
 2. Open `chrome://extensions` and turn on **Developer mode**.
@@ -19,6 +19,16 @@ Changes apply straight away, without a reload.
 4. Reload any open Pinterest tabs.
 
 Needs Chrome 111 or later.
+
+## Install in Safari
+
+Safari only runs extensions that come inside a Mac app, so you build one with Xcode. It uses the same files as the Chrome version. Tested in Safari 18.6 on macOS 15.
+
+1. Download this repository and open `safari/AI Slop Remover.xcodeproj` in Xcode.
+2. Under **Signing & Capabilities**, choose your team for both targets. A free Apple ID works. If Xcode says the bundle identifier is taken, change `com.lucabrbi` to a name of your own in both targets and in `ViewController.swift`.
+3. Press **Run**.
+4. In **Safari → Settings → Extensions**, tick **AI Slop Remover**.
+5. Open Pinterest, click the **AI** icon in the toolbar and choose **Always Allow**. Until you do, the icon shows a warning triangle and nothing is hidden.
 
 ## How it works
 

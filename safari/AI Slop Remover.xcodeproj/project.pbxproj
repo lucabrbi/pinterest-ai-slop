@@ -1,0 +1,625 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		81B3B9C030DF2A3A00541F3C /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81B3B9BF30DF2A3A00541F3C /* AppDelegate.swift */; };
+		81B3B9C430DF2A3A00541F3C /* Main.html in Resources */ = {isa = PBXBuildFile; fileRef = 81B3B9C230DF2A3A00541F3C /* Main.html */; };
+		81B3B9C630DF2A3A00541F3C /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = 81B3B9C530DF2A3A00541F3C /* Icon.png */; };
+		81B3B9C830DF2A3A00541F3C /* Style.css in Resources */ = {isa = PBXBuildFile; fileRef = 81B3B9C730DF2A3A00541F3C /* Style.css */; };
+		81B3B9CA30DF2A3A00541F3C /* Script.js in Resources */ = {isa = PBXBuildFile; fileRef = 81B3B9C930DF2A3A00541F3C /* Script.js */; };
+		81B3B9CC30DF2A3A00541F3C /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81B3B9CB30DF2A3A00541F3C /* ViewController.swift */; };
+		81B3B9CF30DF2A3B00541F3C /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81B3B9CD30DF2A3B00541F3C /* Main.storyboard */; };
+		81B3B9D130DF2A3B00541F3C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 81B3B9D030DF2A3B00541F3C /* Assets.xcassets */; };
+		81B3B9D830DF2A3B00541F3C /* AI Slop Remover Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 81B3B9D730DF2A3B00541F3C /* AI Slop Remover Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		81B3B9DD30DF2A3B00541F3C /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81B3B9DC30DF2A3B00541F3C /* SafariWebExtensionHandler.swift */; };
+		81B3B9F230DF2A3B00541F3C /* slop.css in Resources */ = {isa = PBXBuildFile; fileRef = 81B3B9E930DF2A3B00541F3C /* slop.css */; };
+		81B3B9F330DF2A3B00541F3C /* popup.js in Resources */ = {isa = PBXBuildFile; fileRef = 81B3B9EA30DF2A3B00541F3C /* popup.js */; };
+		81B3B9F430DF2A3B00541F3C /* page.js in Resources */ = {isa = PBXBuildFile; fileRef = 81B3B9EB30DF2A3B00541F3C /* page.js */; };
+		81B3B9F530DF2A3B00541F3C /* popup.html in Resources */ = {isa = PBXBuildFile; fileRef = 81B3B9EC30DF2A3B00541F3C /* popup.html */; };
+		81B3B9F730DF2A3B00541F3C /* icons in Resources */ = {isa = PBXBuildFile; fileRef = 81B3B9EE30DF2A3B00541F3C /* icons */; };
+		81B3B9F830DF2A3B00541F3C /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = 81B3B9EF30DF2A3B00541F3C /* manifest.json */; };
+		81B3B9F930DF2A3B00541F3C /* content.js in Resources */ = {isa = PBXBuildFile; fileRef = 81B3B9F030DF2A3B00541F3C /* content.js */; };
+		81B3B9FA30DF2A3B00541F3C /* settings.js in Resources */ = {isa = PBXBuildFile; fileRef = 81B3B9F130DF2A3B00541F3C /* settings.js */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		81B3B9D930DF2A3B00541F3C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 81B3B9B430DF2A3A00541F3C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 81B3B9D630DF2A3B00541F3C;
+			remoteInfo = "AI Slop Remover Extension";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		81B3B9E430DF2A3B00541F3C /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				81B3B9D830DF2A3B00541F3C /* AI Slop Remover Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		81B3B9BC30DF2A3A00541F3C /* AI Slop Remover.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "AI Slop Remover.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		81B3B9BF30DF2A3A00541F3C /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		81B3B9C330DF2A3A00541F3C /* Base */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = Base; path = Base.lproj/Main.html; sourceTree = "<group>"; };
+		81B3B9C530DF2A3A00541F3C /* Icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Icon.png; sourceTree = "<group>"; };
+		81B3B9C730DF2A3A00541F3C /* Style.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = Style.css; sourceTree = "<group>"; };
+		81B3B9C930DF2A3A00541F3C /* Script.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = Script.js; sourceTree = "<group>"; };
+		81B3B9CB30DF2A3A00541F3C /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		81B3B9CE30DF2A3B00541F3C /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		81B3B9D030DF2A3B00541F3C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		81B3B9D230DF2A3B00541F3C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		81B3B9D730DF2A3B00541F3C /* AI Slop Remover Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "AI Slop Remover Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		81B3B9DC30DF2A3B00541F3C /* SafariWebExtensionHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariWebExtensionHandler.swift; sourceTree = "<group>"; };
+		81B3B9DE30DF2A3B00541F3C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		81B3B9E930DF2A3B00541F3C /* slop.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; name = slop.css; path = ../../slop.css; sourceTree = "<group>"; };
+		81B3B9EA30DF2A3B00541F3C /* popup.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = popup.js; path = ../../popup.js; sourceTree = "<group>"; };
+		81B3B9EB30DF2A3B00541F3C /* page.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = page.js; path = ../../page.js; sourceTree = "<group>"; };
+		81B3B9EC30DF2A3B00541F3C /* popup.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = popup.html; path = ../../popup.html; sourceTree = "<group>"; };
+		81B3B9EE30DF2A3B00541F3C /* icons */ = {isa = PBXFileReference; lastKnownFileType = folder; name = icons; path = ../../icons; sourceTree = "<group>"; };
+		81B3B9EF30DF2A3B00541F3C /* manifest.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = manifest.json; path = ../../manifest.json; sourceTree = "<group>"; };
+		81B3B9F030DF2A3B00541F3C /* content.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = content.js; path = ../../content.js; sourceTree = "<group>"; };
+		81B3B9F130DF2A3B00541F3C /* settings.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = settings.js; path = ../../settings.js; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		81B3B9B930DF2A3A00541F3C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		81B3B9D430DF2A3B00541F3C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		81B3B9B330DF2A3A00541F3C = {
+			isa = PBXGroup;
+			children = (
+				81B3B9BE30DF2A3A00541F3C /* AI Slop Remover */,
+				81B3B9DB30DF2A3B00541F3C /* AI Slop Remover Extension */,
+				81B3B9BD30DF2A3A00541F3C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		81B3B9BD30DF2A3A00541F3C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				81B3B9BC30DF2A3A00541F3C /* AI Slop Remover.app */,
+				81B3B9D730DF2A3B00541F3C /* AI Slop Remover Extension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		81B3B9BE30DF2A3A00541F3C /* AI Slop Remover */ = {
+			isa = PBXGroup;
+			children = (
+				81B3B9BF30DF2A3A00541F3C /* AppDelegate.swift */,
+				81B3B9CB30DF2A3A00541F3C /* ViewController.swift */,
+				81B3B9CD30DF2A3B00541F3C /* Main.storyboard */,
+				81B3B9D030DF2A3B00541F3C /* Assets.xcassets */,
+				81B3B9D230DF2A3B00541F3C /* Info.plist */,
+				81B3B9C130DF2A3A00541F3C /* Resources */,
+			);
+			path = "AI Slop Remover";
+			sourceTree = "<group>";
+		};
+		81B3B9C130DF2A3A00541F3C /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				81B3B9C230DF2A3A00541F3C /* Main.html */,
+				81B3B9C530DF2A3A00541F3C /* Icon.png */,
+				81B3B9C730DF2A3A00541F3C /* Style.css */,
+				81B3B9C930DF2A3A00541F3C /* Script.js */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		81B3B9DB30DF2A3B00541F3C /* AI Slop Remover Extension */ = {
+			isa = PBXGroup;
+			children = (
+				81B3B9E830DF2A3B00541F3C /* Resources */,
+				81B3B9DC30DF2A3B00541F3C /* SafariWebExtensionHandler.swift */,
+				81B3B9DE30DF2A3B00541F3C /* Info.plist */,
+			);
+			path = "AI Slop Remover Extension";
+			sourceTree = "<group>";
+		};
+		81B3B9E830DF2A3B00541F3C /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				81B3B9E930DF2A3B00541F3C /* slop.css */,
+				81B3B9EA30DF2A3B00541F3C /* popup.js */,
+				81B3B9EB30DF2A3B00541F3C /* page.js */,
+				81B3B9EC30DF2A3B00541F3C /* popup.html */,
+				81B3B9EE30DF2A3B00541F3C /* icons */,
+				81B3B9EF30DF2A3B00541F3C /* manifest.json */,
+				81B3B9F030DF2A3B00541F3C /* content.js */,
+				81B3B9F130DF2A3B00541F3C /* settings.js */,
+			);
+			name = Resources;
+			path = "AI Slop Remover Extension";
+			sourceTree = SOURCE_ROOT;
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		81B3B9BB30DF2A3A00541F3C /* AI Slop Remover */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 81B3B9E530DF2A3B00541F3C /* Build configuration list for PBXNativeTarget "AI Slop Remover" */;
+			buildPhases = (
+				81B3B9B830DF2A3A00541F3C /* Sources */,
+				81B3B9B930DF2A3A00541F3C /* Frameworks */,
+				81B3B9BA30DF2A3A00541F3C /* Resources */,
+				81B3B9E430DF2A3B00541F3C /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				81B3B9DA30DF2A3B00541F3C /* PBXTargetDependency */,
+			);
+			name = "AI Slop Remover";
+			packageProductDependencies = (
+			);
+			productName = "AI Slop Remover";
+			productReference = 81B3B9BC30DF2A3A00541F3C /* AI Slop Remover.app */;
+			productType = "com.apple.product-type.application";
+		};
+		81B3B9D630DF2A3B00541F3C /* AI Slop Remover Extension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 81B3B9E130DF2A3B00541F3C /* Build configuration list for PBXNativeTarget "AI Slop Remover Extension" */;
+			buildPhases = (
+				81B3B9D330DF2A3B00541F3C /* Sources */,
+				81B3B9D430DF2A3B00541F3C /* Frameworks */,
+				81B3B9D530DF2A3B00541F3C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "AI Slop Remover Extension";
+			packageProductDependencies = (
+			);
+			productName = "AI Slop Remover Extension";
+			productReference = 81B3B9D730DF2A3B00541F3C /* AI Slop Remover Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		81B3B9B430DF2A3A00541F3C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2630;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					81B3B9BB30DF2A3A00541F3C = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					81B3B9D630DF2A3B00541F3C = {
+						CreatedOnToolsVersion = 26.3;
+					};
+				};
+			};
+			buildConfigurationList = 81B3B9B730DF2A3A00541F3C /* Build configuration list for PBXProject "AI Slop Remover" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 81B3B9B330DF2A3A00541F3C;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 81B3B9BD30DF2A3A00541F3C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				81B3B9BB30DF2A3A00541F3C /* AI Slop Remover */,
+				81B3B9D630DF2A3B00541F3C /* AI Slop Remover Extension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		81B3B9BA30DF2A3A00541F3C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				81B3B9C630DF2A3A00541F3C /* Icon.png in Resources */,
+				81B3B9CF30DF2A3B00541F3C /* Main.storyboard in Resources */,
+				81B3B9CA30DF2A3A00541F3C /* Script.js in Resources */,
+				81B3B9C430DF2A3A00541F3C /* Main.html in Resources */,
+				81B3B9D130DF2A3B00541F3C /* Assets.xcassets in Resources */,
+				81B3B9C830DF2A3A00541F3C /* Style.css in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		81B3B9D530DF2A3B00541F3C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				81B3B9F930DF2A3B00541F3C /* content.js in Resources */,
+				81B3B9FA30DF2A3B00541F3C /* settings.js in Resources */,
+				81B3B9F830DF2A3B00541F3C /* manifest.json in Resources */,
+				81B3B9F430DF2A3B00541F3C /* page.js in Resources */,
+				81B3B9F530DF2A3B00541F3C /* popup.html in Resources */,
+				81B3B9F730DF2A3B00541F3C /* icons in Resources */,
+				81B3B9F230DF2A3B00541F3C /* slop.css in Resources */,
+				81B3B9F330DF2A3B00541F3C /* popup.js in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		81B3B9B830DF2A3A00541F3C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				81B3B9CC30DF2A3A00541F3C /* ViewController.swift in Sources */,
+				81B3B9C030DF2A3A00541F3C /* AppDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		81B3B9D330DF2A3B00541F3C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				81B3B9DD30DF2A3B00541F3C /* SafariWebExtensionHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		81B3B9DA30DF2A3B00541F3C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 81B3B9D630DF2A3B00541F3C /* AI Slop Remover Extension */;
+			targetProxy = 81B3B9D930DF2A3B00541F3C /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		81B3B9C230DF2A3A00541F3C /* Main.html */ = {
+			isa = PBXVariantGroup;
+			children = (
+				81B3B9C330DF2A3A00541F3C /* Base */,
+			);
+			name = Main.html;
+			sourceTree = "<group>";
+		};
+		81B3B9CD30DF2A3B00541F3C /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				81B3B9CE30DF2A3B00541F3C /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		81B3B9DF30DF2A3B00541F3C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		81B3B9E030DF2A3B00541F3C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		81B3B9E230DF2A3B00541F3C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "AI Slop Remover Extension/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "AI Slop Remover Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.lucabrbi.ai-slop-remover.Extension";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		81B3B9E330DF2A3B00541F3C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "AI Slop Remover Extension/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "AI Slop Remover Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.lucabrbi.ai-slop-remover.Extension";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		81B3B9E630DF2A3B00541F3C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "AI Slop Remover/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "AI Slop Remover";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.lucabrbi.ai-slop-remover";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		81B3B9E730DF2A3B00541F3C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "AI Slop Remover/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "AI Slop Remover";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.lucabrbi.ai-slop-remover";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		81B3B9B730DF2A3A00541F3C /* Build configuration list for PBXProject "AI Slop Remover" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				81B3B9DF30DF2A3B00541F3C /* Debug */,
+				81B3B9E030DF2A3B00541F3C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		81B3B9E130DF2A3B00541F3C /* Build configuration list for PBXNativeTarget "AI Slop Remover Extension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				81B3B9E230DF2A3B00541F3C /* Debug */,
+				81B3B9E330DF2A3B00541F3C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		81B3B9E530DF2A3B00541F3C /* Build configuration list for PBXNativeTarget "AI Slop Remover" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				81B3B9E630DF2A3B00541F3C /* Debug */,
+				81B3B9E730DF2A3B00541F3C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 81B3B9B430DF2A3A00541F3C /* Project object */;
+}
