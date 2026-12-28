@@ -2,7 +2,7 @@
 
 A Chrome and Safari extension that gets AI images and ads off Pinterest.
 
-<img src="docs/popup.png" width="304" alt="The popup: Remove, Red screen or Show for AI pins, and a switch to remove ads">
+<img src="https://cdn.jsdelivr.net/gh/lucabrbi/pinterest-ai-slop@a7e8536c393c8227ca1322d98a36452358b66224/docs/popup.png" width="304" alt="The popup: Remove, Red screen or Show for AI pins, and a switch to remove ads">
 
 - **Remove:** AI pins disappear and the pins below move up.
 - **Red screen:** AI pins become a red block that says AI SLOP, in Helvetica.
